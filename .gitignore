@@ -1,0 +1,21 @@
+git status --short
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Original and processed image datasets
+data/raw/
+data/processed/images/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Temporary files
+.DS_Store
+Thumbs.db

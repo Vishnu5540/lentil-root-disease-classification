@@ -1,0 +1,2 @@
+epoch,train_loss,val_loss,val_accuracy,val_macro_precision,val_macro_recall,val_macro_f1
+1,1.140869140625,1.1697226762771606,0.0,0.0,0.0,0.0

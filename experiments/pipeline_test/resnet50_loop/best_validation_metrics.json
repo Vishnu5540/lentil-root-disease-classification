@@ -1,0 +1,25 @@
+{
+    "loss": 1.1697226762771606,
+    "accuracy": 0.0,
+    "macro_precision": 0.0,
+    "macro_recall": 0.0,
+    "macro_f1": 0.0,
+    "confusion_matrix": [
+        [
+            0,
+            0,
+            0
+        ],
+        [
+            1,
+            0,
+            0
+        ],
+        [
+            1,
+            2,
+            0
+        ]
+    ],
+    "samples": 4
+}

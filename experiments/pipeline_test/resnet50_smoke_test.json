@@ -1,0 +1,9 @@
+{
+    "model": "resnet50",
+    "training_batch_size": 2,
+    "training_loss": 1.08935546875,
+    "validation_accuracy_one_batch": 0.5,
+    "validation_macro_f1_one_batch": 0.3333333333333333,
+    "test_set_used": false,
+    "checkpoint": "experiments/pipeline_test/resnet50_smoke_test.pth"
+}

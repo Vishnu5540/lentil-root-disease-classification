@@ -1,0 +1,9 @@
+{
+    "model": "efficientnet_b0",
+    "training_batch_size": 2,
+    "training_loss": 1.19580078125,
+    "validation_accuracy_one_batch": 0.0,
+    "validation_macro_f1_one_batch": 0.0,
+    "test_set_used": false,
+    "checkpoint": "experiments/pipeline_test/efficientnet_b0_smoke_test.pth"
+}

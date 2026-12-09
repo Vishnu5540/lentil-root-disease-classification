@@ -1,0 +1,41 @@
+{
+    "dataset": "Root2 Lentil Aphanomyces Root Rot",
+    "total_original_images": 6460,
+    "included_images": 3275,
+    "excluded_images": 3185,
+    "unique_groups": 825,
+    "split_method": "Two-stage StratifiedGroupKFold",
+    "group_key": [
+        "Experiment",
+        "Lentil_ID"
+    ],
+    "random_seed": 42,
+    "sklearn_version": "1.9.1",
+    "split_image_counts": {
+        "train": 2296,
+        "test": 467,
+        "validation": 512
+    },
+    "class_counts": {
+        "train": {
+            "Susceptible": 870,
+            "Partially Resistant": 518,
+            "Resistant": 908
+        },
+        "validation": {
+            "Susceptible": 194,
+            "Partially Resistant": 117,
+            "Resistant": 201
+        },
+        "test": {
+            "Susceptible": 177,
+            "Partially Resistant": 106,
+            "Resistant": 184
+        }
+    },
+    "groups_crossing_splits": 0,
+    "verification": "PASSED",
+    "manifest_file": "data/processed/manifests/root2_three_class_split_manifest_seed42.csv",
+    "manifest_sha256": "617990ed27c62e66c0345db43f8e535c457c82bca1eff69a5b5e041331d17fcc",
+    "note": "Newly generated split; not claimed to reproduce the previous split."
+}
