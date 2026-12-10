@@ -4,24 +4,21 @@
     "manifest": "data/processed/manifests/root2_three_class_split_manifest_seed42.csv",
     "image_integrity": "data/dataset_audit/image_integrity.csv",
     "split_audit": "data/dataset_audit/split_audit_seed42.json",
-
     "random_seed": 42,
     "image_size": 224,
     "num_classes": 3,
-
     "class_names": [
         "Resistant",
         "Partially Resistant",
         "Susceptible"
     ],
-
     "models": [
         "resnet50",
         "efficientnet_b0",
         "densenet201",
-        "vit_b_16"
+        "vit_b_16",
+        "densenet201_cbam"
     ],
-
     "pretrained": true,
     "batch_size": 2,
     "gradient_accumulation_steps": 8,
@@ -31,7 +28,6 @@
     "mixed_precision": true,
     "num_workers": 2,
     "early_stopping_patience": 5,
-
     "selection_metric": "validation_macro_f1",
     "test_usage": "final_evaluation_only"
 }

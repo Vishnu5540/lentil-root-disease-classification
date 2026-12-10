@@ -1,0 +1,40 @@
+{
+  "method": "Paired cluster bootstrap: resample (Experiment, Lentil_ID) groups with replacement and retain all images in each sampled group.",
+  "test_images": 467,
+  "test_groups": 117,
+  "replicates": 10000,
+  "random_seed": 42,
+  "comparisons": [
+    {
+      "comparison": "Swin-Tiny vs ResNet50",
+      "test_images": 467,
+      "test_groups": 117,
+      "observed_macro_f1_difference": 0.02666852230817507,
+      "cluster_bootstrap_95_ci_lower": -0.002843495157385894,
+      "cluster_bootstrap_95_ci_upper": 0.05648480839500375,
+      "bootstrap_replicates": 10000,
+      "random_seed": 42
+    },
+    {
+      "comparison": "Swin-Tiny vs EfficientNet-B0",
+      "test_images": 467,
+      "test_groups": 117,
+      "observed_macro_f1_difference": 0.03428619100453023,
+      "cluster_bootstrap_95_ci_lower": 0.00866159560067517,
+      "cluster_bootstrap_95_ci_upper": 0.059894254882183924,
+      "bootstrap_replicates": 10000,
+      "random_seed": 42
+    },
+    {
+      "comparison": "Swin-Tiny vs DenseNet201",
+      "test_images": 467,
+      "test_groups": 117,
+      "observed_macro_f1_difference": 0.02098995149508731,
+      "cluster_bootstrap_95_ci_lower": -0.008680250105894662,
+      "cluster_bootstrap_95_ci_upper": 0.05118804194551076,
+      "bootstrap_replicates": 10000,
+      "random_seed": 42
+    }
+  ],
+  "limitation": "This estimates uncertainty by resampling test groups. It does not independently validate generalization to new experiments."
+}

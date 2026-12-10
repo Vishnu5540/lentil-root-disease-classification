@@ -1,0 +1,45 @@
+{
+  "test_samples": 467,
+  "method": {
+    "mcnemar": "Exact two-sided paired McNemar test on per-image correctness",
+    "multiple_testing": "Holm correction across three comparisons",
+    "bootstrap": "10,000 paired bootstrap replicates, stratified by true class; percentile 95% CI",
+    "random_seed": 42
+  },
+  "comparisons": [
+    {
+      "comparison": "Swin-Tiny vs ResNet50",
+      "swin_correct_comparator_wrong": 23,
+      "swin_wrong_comparator_correct": 13,
+      "mcnemar_exact_p_raw": 0.13249816396273675,
+      "macro_f1_difference": 0.02666852230817507,
+      "bootstrap_95_ci_lower": -0.002098079194481796,
+      "bootstrap_95_ci_upper": 0.05717002858167867,
+      "bootstrap_replicates": 10000,
+      "mcnemar_p_holm": 0.2649963279254735
+    },
+    {
+      "comparison": "Swin-Tiny vs EfficientNet-B0",
+      "swin_correct_comparator_wrong": 24,
+      "swin_wrong_comparator_correct": 9,
+      "mcnemar_exact_p_raw": 0.013530986849218607,
+      "macro_f1_difference": 0.03428619100453023,
+      "bootstrap_95_ci_lower": 0.0075904330777055,
+      "bootstrap_95_ci_upper": 0.06117408903827036,
+      "bootstrap_replicates": 10000,
+      "mcnemar_p_holm": 0.04059296054765582
+    },
+    {
+      "comparison": "Swin-Tiny vs DenseNet201",
+      "swin_correct_comparator_wrong": 20,
+      "swin_wrong_comparator_correct": 11,
+      "mcnemar_exact_p_raw": 0.14961278438568115,
+      "macro_f1_difference": 0.02098995149508731,
+      "bootstrap_95_ci_lower": -0.006146959521093382,
+      "bootstrap_95_ci_upper": 0.04791036019243041,
+      "bootstrap_replicates": 10000,
+      "mcnemar_p_holm": 0.2649963279254735
+    }
+  ],
+  "interpretation_note": "Bootstrap resampling is image-level and does not account for possible within-(Experiment, Lentil_ID) dependence. Interpret inferential results with this limitation in mind."
+}

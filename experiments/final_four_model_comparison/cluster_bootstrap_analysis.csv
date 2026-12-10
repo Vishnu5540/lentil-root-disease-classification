@@ -1,0 +1,4 @@
+comparison,test_images,test_groups,observed_macro_f1_difference,cluster_bootstrap_95_ci_lower,cluster_bootstrap_95_ci_upper,bootstrap_replicates,random_seed
+Swin-Tiny vs ResNet50,467,117,0.02666852230817507,-0.002843495157385894,0.05648480839500375,10000,42
+Swin-Tiny vs EfficientNet-B0,467,117,0.03428619100453023,0.00866159560067517,0.059894254882183924,10000,42
+Swin-Tiny vs DenseNet201,467,117,0.02098995149508731,-0.008680250105894662,0.05118804194551076,10000,42

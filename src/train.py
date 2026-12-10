@@ -79,7 +79,7 @@ def main():
     parser.add_argument(
         "--model",
         required=True,
-        choices=["resnet50", "efficientnet_b0", "densenet201", "vit_b_16"],
+        choices=["resnet50", "efficientnet_b0", "densenet201", "vit_b_16", "densenet201_cbam", "swin_t"],
     )
     parser.add_argument("--epochs", type=int, default=None)
     parser.add_argument("--max-train-batches", type=int, default=None)
