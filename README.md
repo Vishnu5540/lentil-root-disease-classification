@@ -18,8 +18,8 @@ The study compares four deep learning architectures using a fixed, group-aware t
 
 This project uses the **Root2 dataset** published by Marzougui et al. (2020).
 
-- Paper: [Generalized linear model with elastic net regularization and convolutional neural network for evaluating Aphanomyces root rot severity in lentil](https://doi.org/10.34133/2020/2393062)
-- Dataset: [Zenodo record](https://doi.org/10.5281/zenodo.4018168)
+- **Paper:** [Generalized linear model with elastic net regularization and convolutional neural network for evaluating Aphanomyces root rot severity in lentil](https://doi.org/10.34133/2020/2393062)
+- **Dataset:** [Zenodo record](https://doi.org/10.5281/zenodo.4018168)
 
 The original dataset contains images from LSP 2017, LSP 2018, and RIL 2018 experiments.
 
@@ -74,6 +74,7 @@ Dataset images and processed data are not included in this GitHub repository. Ob
 ### Training augmentation
 
 Training images use:
+
 - Random horizontal flipping.
 - Random rotation.
 - Color jitter.
@@ -92,6 +93,7 @@ The final four-model comparison includes:
 ### Training approach
 
 The implementation includes:
+
 - ImageNet-pretrained model initialization.
 - Weighted cross-entropy loss.
 - AdamW optimizer.
@@ -105,32 +107,7 @@ The main configuration is stored in:
 
 `configs/training_config.json`
 
-Training requires a CUDA-capable GPU.
 **Important:** Running training for an existing experiment can overwrite its training log and model checkpoints. Do not run training commands against completed experiment directories unless you intentionally want to replace those outputs.
-
-python -m pip install -r requirements.txt
-
-
-
-The requirements file records the core package versions in the current
-development environment. They may differ from those used for the original
-training experiments.
-
-## Installation
-
-Use Python 3.12 or a compatible Python environment.
-
-bash
-git clone https://github.com/Vishnu5540/lentil-root-disease-classification.git
-cd lentil-root-disease-classification
-
-python -m venv .venv
-source .venv/bin/activate
-
-# Install CUDA-compatible PyTorch and Torchvision for your system
-# using https://pytorch.org/get-started/locally/
-
-python -m pip install -r requirements.txt
 
 ## Final Test Results
 
@@ -150,6 +127,7 @@ The Partially Resistant class remains more difficult to classify than the other 
 ## Statistical and Error Analysis
 
 The final comparison includes:
+
 - Class-wise performance metrics.
 - Confusion matrices.
 - Image-level test predictions.
@@ -166,7 +144,7 @@ The cluster bootstrap analysis uses test groups defined by experiment and lentil
 
 Important project files and directories include:
 
-text
+```text
 .
 ├── configs/
 │   └── training_config.json
@@ -187,21 +165,55 @@ text
     ├── models.py
     ├── train.py
     └── evaluate_swin_t.py
-
+```
 
 This is a list of key files, not a complete listing of the repository.
 
 ## Software and Hardware
 
 The project uses:
-- Python
+
+- Python 3.12
 - PyTorch
+- Torchvision
 - NumPy
 - Pandas
 - Scikit-learn
 - Pillow
 
-Training requires a CUDA-capable GPU. Exact dependency versions should be taken from the environment used for each experiment.
+Training requires a CUDA-capable GPU and a compatible PyTorch CUDA build.
+
+## Installation
+
+Use Python 3.12 or a compatible Python environment.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Vishnu5540/lentil-root-disease-classification.git
+cd lentil-root-disease-classification
+```
+
+### 2. Create and activate a virtual environment
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Install PyTorch and Torchvision
+
+Install CUDA-compatible PyTorch and Torchvision builds for your system using the official installation selector:
+
+https://pytorch.org/get-started/locally/
+
+### 4. Install the remaining dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The requirements file records package versions from the current development environment. They may differ from those used for the original training experiments.
 
 ## Reproducibility Notes
 
