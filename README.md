@@ -107,7 +107,21 @@ The main configuration is stored in:
 
 Training requires a CUDA-capable GPU.
 
-**Important:** Running training for an existing experiment can overwrite its training log and model checkpoints. Do not run training commands against completed experiment directories unless you intentionally want to replace those outputs.
+## Installation
+
+Use Python 3.12 or a compatible Python environment.
+
+```bash
+git clone https://github.com/Vishnu5540/lentil-root-disease-classification.git
+cd lentil-root-disease-classification
+
+python -m venv .venv
+source .venv/bin/activate
+
+# Install CUDA-compatible PyTorch and Torchvision for your system
+# using https://pytorch.org/get-started/locally/
+
+python -m pip install -r requirements.txt
 
 ## Final Test Results
 
