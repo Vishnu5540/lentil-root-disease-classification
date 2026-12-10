@@ -106,12 +106,21 @@ The main configuration is stored in:
 `configs/training_config.json`
 
 Training requires a CUDA-capable GPU.
+**Important:** Running training for an existing experiment can overwrite its training log and model checkpoints. Do not run training commands against completed experiment directories unless you intentionally want to replace those outputs.
+
+python -m pip install -r requirements.txt
+
+
+
+The requirements file records the core package versions in the current
+development environment. They may differ from those used for the original
+training experiments.
 
 ## Installation
 
 Use Python 3.12 or a compatible Python environment.
 
-```bash
+bash
 git clone https://github.com/Vishnu5540/lentil-root-disease-classification.git
 cd lentil-root-disease-classification
 
@@ -157,7 +166,7 @@ The cluster bootstrap analysis uses test groups defined by experiment and lentil
 
 Important project files and directories include:
 
-```text
+text
 .
 ├── configs/
 │   └── training_config.json
@@ -178,7 +187,7 @@ Important project files and directories include:
     ├── models.py
     ├── train.py
     └── evaluate_swin_t.py
-```
+
 
 This is a list of key files, not a complete listing of the repository.
 
@@ -187,7 +196,6 @@ This is a list of key files, not a complete listing of the repository.
 The project uses:
 - Python
 - PyTorch
-- Torchvision
 - NumPy
 - Pandas
 - Scikit-learn
